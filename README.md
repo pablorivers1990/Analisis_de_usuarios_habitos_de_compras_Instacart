@@ -1,1 +1,3 @@
 # Analisis_de_usuarios_habitos_de_compras_Instacart
+Descripcion del proyecto: En este proyecto, se trabajó con datos de Instacart.
+Instacart es una plataforma de entregas de comestibles donde la clientela puede registrar un pedido y hacer que se lo entreguen, similar a Uber Eats y Door Dash. Se evaluaron los habitos de compras, horarios, produtos mas relevante y menos relevantes y produto(s) estrella.
